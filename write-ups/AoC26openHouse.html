@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>[ PIKA-BBS ] Advent of Code 2026 - Open House</title>
-  <meta name="description" content="An old report uploaded without thinking about what was buried inside it — OSINT and staff page leak write-up.">
+  <title>[ PIKA-BBS ] Your Report Title</title>
+  <meta name="description" content="Brief description of your write-up report.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='18' font-weight='700' fill='%2300ff00' text-anchor='middle' dominant-baseline='middle'%3E%3EP%3C/text%3E%3C/svg%3E" type="image/svg+xml">
   <meta name="theme-color" content="#0a0a0a">
   <style>
@@ -85,8 +85,8 @@
 <main class="wrap">
   <div class="terminal">
     <div class="term-header">
-      <div class="term-title">Advent of Code 2026 - Open House</div>
-      <div class="term-status" id="status">CARRIER: 2400 &bull; 8N1 &bull; CATEGORY: OSINT</div>
+      <div class="term-title">AoC26: Open House</div>
+      <div class="term-status" id="status">CARRIER: 2400 &bull; 8N1 &bull; CATEGORY: WEB</div>
     </div>
 
     <div class="term-body">
@@ -96,24 +96,22 @@
       </div>
 
       <div class="prompt-line">
-        <span class="prompt">PIKA-BBS&gt;</span> cat writeups/AoC26openHouse.html<span class="cursor"></span>
+        <span class="prompt">PIKA-BBS&gt;</span> cat writeups/Aoc26openHouse.html<span class="cursor"></span>
       </div>
 
       <div class="writeup-content">
-        <div class="meta"><span>Category</span> <span>12/05/26</span> <span>Author: Douglas</span></div>
+        <div class="meta"><span>OSINT</span> <span>12/7/2026</span> <span>Author: Douglas</span></div>
 
         <h3>Overview</h3>
-        <p>Someone uploaded an old report without thinking about what was buried inside it. The same username they've used since school was reused, and every one of those decisions was perfectly reasonable on its own — together, they wrote the email that emptied the town.</p>
+        <p>Information especially if its on public sites can be one of the most valuable assets in any sort of triaging. In this AoC26 room, we explored various OSINT techniques to gather intelligence about a target individual ultizing Robots.txt to see user emails and data as well as OSINT tools to find who they are. </p>
 
         <h3>Details</h3>
-        <pre>The Gazette published a staff page. OSINT differences: strip details out of files before publishing them, and treat anything posted online as out of your hands the moment it goes up.</pre>
+        <pre>We primarily searched around for data such a report then used, exiftool to figure out who wrote the report and their real name based on the username data from the PDF. </pre>
 
         <h3>Remediation</h3>
-        <p>Review and redact staff pages before publishing; avoid reusing usernames across personal and professional accounts.</p>
+        <p>Always make sure that your disallowed paths in robots.txt are properly configured to prevent unauthorized access to sensitive information. As well as expunging metadata from files to remove any sensitive information that might be exposed.</p>
 
         <div class="disclaimer"><strong>Disclaimer:</strong> This write-up is for educational and informational purposes only.</div>
-
-        <img src="../images/AoCDay5_openHouse.jpeg" alt="AoCDay5 openHouse evidence screenshot" style="max-width:100%; border:1px solid var(--border); border-radius:4px; margin:1rem 0;">
       </div>
 
       <div style="margin-top:1.5rem; text-align:center;">
